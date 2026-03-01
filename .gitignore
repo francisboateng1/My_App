@@ -7,6 +7,24 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
+
+# Node modules
+frontend/node_modules/
+backend/node_modules/
+
+# Build folders
+frontend/dist/
+frontend/build/
+
+# Environment files
+*.env
+
+# Log files
+*.log
+
+
+
+
 # Node modules
 node_modules/
 
