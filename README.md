@@ -28,7 +28,7 @@ A full-stack **React** + **Node.js** authentication application with **dark-mode
 ---
 
 ## Project Structure
-##my-app/
+<pre> ``` my-app/
 ├── backend/
 │ ├── server.js # Express backend server
 │ ├── package.json
@@ -42,7 +42,7 @@ A full-stack **React** + **Node.js** authentication application with **dark-mode
 │ ├── package.json
 │ └── node_modules/
 ├── .gitignore
-└── README.md##
+└── README.md ```</pre>  
 
 
 ---
