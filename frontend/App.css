@@ -1,0 +1,49 @@
+/* Dark page background and center alignment */
+.app-background {
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+}
+
+/* Container for the card */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+/* Tab Buttons */
+.tab-buttons {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+  gap: 1rem;
+}
+
+.tab-buttons button {
+  padding: 0.6rem 1.5rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #334155;
+  color: #f1f5f9;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.tab-buttons button:hover {
+  background: #475569;
+}
+
+.tab-buttons .active-tab {
+  background: #6366f1;
+  color: white;
+  box-shadow: 0 4px 10px rgba(99, 102, 241, 0.5);
+}
+
+/* Keep your previous login-card, inputs, buttons, hover effects */
+/* Example: login-card shadow, gradient button, input focus glow, etc. */
